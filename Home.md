@@ -42,12 +42,6 @@ Food truck customers often deal with long wait times and lack real-time visibili
 
 ---
 
-## 📷 Preview
-
-<img width="975" height="518" alt="image" src="https://github.com/user-attachments/assets/aed3a836-c28a-4a00-aa70-ff0304f14b05" />
-
----
-
 ## 📅 Weekly Development Plan (Overview)
 
 | Week | Goal                                     | Status   |
