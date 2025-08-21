@@ -33,17 +33,12 @@ Food truck customers often deal with long wait times and lack real-time visibili
 - Created GitHub repo and connected it to GitHub Classroom
 - Added project outline to GitHub Wiki
 - Created initial `README.md` with placeholder content
-
----
-
-## ✅ Week 2 Progress
-
-- Initializing Jetpack Compose Android app (`Hello TruckMate!`)
-- Connecting Firebase and added `google-services.json`
-- Updating Gradle files to support Google Services and Firebase libraries
-- Merging remote `main` branch and resolved conflicts
-- Pushing working app code to GitHub
-- Updating changes Wiki
+- Initialized Jetpack Compose Android app (`Hello TruckMate!`)
+- Connected Firebase and added `google-services.json`
+- Updatied Gradle files to support Google Services and Firebase libraries
+- Merged remote `main` branch and resolved conflicts
+- Pushed working app code to GitHub
+- Updated Wiki
 
 ---
 
