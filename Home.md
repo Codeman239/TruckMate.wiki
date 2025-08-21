@@ -65,3 +65,11 @@ Food truck customers often deal with long wait times and lack real-time visibili
 | 6    | Queue + Notifications        |   IN PROGRESS   |
 | 7    | UI Polish + Rewards          |   IN PROGRESS   |
 | 8    | Testing, CI/CD, Submission   |   IN PROGRESS   |
+
+
+---
+
+## Repo Links
+
+- **GitHub Repository:** [https://github.com/Codeman239/truckmate](https://github.com/Codeman239/truckmate)  
+- **GitHub Wiki:** [https://github.com/Codeman239/truckmate/wiki](https://github.com/Codeman239/truckmate/wiki)
