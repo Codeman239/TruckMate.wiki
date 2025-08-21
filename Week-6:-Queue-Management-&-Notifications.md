@@ -2,10 +2,10 @@
 Implemented queue management UI and basic push notification integration. This week begins integration with Firebase Cloud Messaging and Firestore triggers (mocked where necessary).
 
 ## Completed
-QueueScreen to show customer’s queue position.
-Order status updates (Pending → Preparing → Ready).
-FCM integration (client receives notification; Cloud Function stub or manual server test).
-Firestore structure for queue: orders/{orderId} with status, queuePosition.
+* QueueScreen to show customer’s queue position.
+* Order status updates (Pending → Preparing → Ready).
+* FCM integration (client receives notification; Cloud Function stub or manual server test).
+* Firestore structure for queue: orders/{orderId} with status, queuePosition.
 
 ## Files / Paths to Commit
 app/src/main/java/com/codyhassey/truckmate/ui/queue/QueueScreen.kt
