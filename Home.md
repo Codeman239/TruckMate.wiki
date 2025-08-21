@@ -53,18 +53,18 @@ Food truck customers often deal with long wait times and lack real-time visibili
 
 ---
 
-## 📅 Weekly Progress Plan
+## 📅 Weekly Development Plan (Overview)
 
-| Week | Goal                         |
-|------|------------------------------|
-| 1    | Project Outline              |      DONE       |
-| 2    | Setup, Firebase, Gradle      |   IN PROGRESS   |
-| 3    | Auth + Firestore             |   IN PROGRESS   |
-| 4    | Maps + Location              |   IN PROGRESS   |
-| 5    | Menu + Order Flow            |   IN PROGRESS   |
-| 6    | Queue + Notifications        |   IN PROGRESS   |
-| 7    | UI Polish + Rewards          |   IN PROGRESS   |
-| 8    | Testing, CI/CD, Submission   |   IN PROGRESS   |
+| Week | Goal                                     | Status   |
+|------|------------------------------------------|----------|
+| 1    | Project Outline, GitHub Repo Setup       | ✅ Done |
+| 2    | Project Setup, Firebase, Gradle Config   | ✅ Done |
+| 3    | Authentication & Firestore Integration   | ✅ Done |
+| 4    | Map & Location Integration               | ✅ Done |
+| 5    | Live Menu + Ordering Flow                | ✅ Done |
+| 6    | Queue Management + Notifications         | ✅ Done |
+| 7    | UI Polish, Profile & Loyalty Rewards     | ✅ Done |
+| 8    | Final Testing, CI/CD, Deployment         | ✅ Done |
 
 
 ---
