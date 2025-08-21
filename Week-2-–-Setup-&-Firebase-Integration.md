@@ -28,18 +28,11 @@
 
 | Week | Goal                                     | Status   |
 |------|------------------------------------------|----------|
-| 1    | Project Outline, GitHub Repo Setup       | ✅ Done  |
-| 2    | Project Setup, Firebase, Gradle Config   | ✅ Done  |
-| 3    | Authentication & Firestore Integration   | ⏳ In Progress |
-| 4    | Map & Location Integration               | ⏳       |
-| 5    | Live Menu + Ordering Flow                | ⏳       |
-| 6    | Queue Management + Notifications         | ⏳       |
-| 7    | UI Polish, Profile & Loyalty Rewards     | ⏳       |
-| 8    | Final Testing, CI/CD, Deployment         | ⏳       |
-
----
-
-## IV. Repo Links
-
-- **GitHub Repository:** [https://github.com/Codeman239/truckmate](https://github.com/Codeman239/truckmate)  
-- **GitHub Wiki:** [https://github.com/Codeman239/truckmate/wiki](https://github.com/Codeman239/truckmate/wiki)
+| 1    | Project Outline, GitHub Repo Setup       | ✅ Done |
+| 2    | Project Setup, Firebase, Gradle Config   | ✅ Done |
+| 3    | Authentication & Firestore Integration   | ✅ Done |
+| 4    | Map & Location Integration               | ✅ Done |
+| 5    | Live Menu + Ordering Flow                | ✅ Done |
+| 6    | Queue Management + Notifications         | ✅ Done |
+| 7    | UI Polish, Profile & Loyalty Rewards     | ✅ Done |
+| 8    | Final Testing, CI/CD, Deployment         | ✅ Done |
