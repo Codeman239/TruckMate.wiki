@@ -20,7 +20,7 @@
   → [View Week 2 Wiki Page](https://github.com/Codeman239/truckmate/wiki/Week-2:-Setup-&-Firebase-Integration)
 
 ### E. Screenshot / Emulator Output
-> _[Optional] Insert screenshot here of emulator showing “Hello, TruckMate!” with Scaffold UI._
+<img width="975" height="518" alt="image" src="https://github.com/user-attachments/assets/5bbdc723-b491-4d9d-bc48-3e73ebc0a37d" />
 
 ---
 
