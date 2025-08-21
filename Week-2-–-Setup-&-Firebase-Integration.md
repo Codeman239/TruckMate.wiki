@@ -23,16 +23,3 @@
 <img width="975" height="518" alt="image" src="https://github.com/user-attachments/assets/5bbdc723-b491-4d9d-bc48-3e73ebc0a37d" />
 
 ---
-
-## III. Weekly Development Plan (Overview)
-
-| Week | Goal                                     | Status   |
-|------|------------------------------------------|----------|
-| 1    | Project Outline, GitHub Repo Setup       | ✅ Done |
-| 2    | Project Setup, Firebase, Gradle Config   | ✅ Done |
-| 3    | Authentication & Firestore Integration   | ✅ Done |
-| 4    | Map & Location Integration               | ✅ Done |
-| 5    | Live Menu + Ordering Flow                | ✅ Done |
-| 6    | Queue Management + Notifications         | ✅ Done |
-| 7    | UI Polish, Profile & Loyalty Rewards     | ✅ Done |
-| 8    | Final Testing, CI/CD, Deployment         | ✅ Done |
