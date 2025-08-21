@@ -17,7 +17,6 @@
 
 ### D. GitHub Wiki & Documentation
 - Created **GitHub Wiki** for ongoing week-by-week progress  
-  → [View Week 2 Wiki Page](https://github.com/Codeman239/truckmate/wiki/Week-2:-Setup-&-Firebase-Integration)
 
 ### E. Screenshot / Emulator Output
 <img width="975" height="518" alt="image" src="https://github.com/user-attachments/assets/5bbdc723-b491-4d9d-bc48-3e73ebc0a37d" />
