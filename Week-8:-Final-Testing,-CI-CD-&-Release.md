@@ -1,5 +1,5 @@
 ## Overview
-Finalize tests, add CI pipeline, create signed release build, and prepare for Google Play submission. Run through the Google Play Launch checklist.
+Finalize tests, add CI pipeline, create signed release build, prepare for Google Play submission and run through the Google Play Launch checklist.
 
 ## Completed
 * End-to-end manual test pass (core flows: login → map → menu → order → queue → rewards).
